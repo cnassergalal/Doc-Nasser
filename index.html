@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASSER | Web Developer</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing:border-box;font-family: 'Segoe UI', Arial, Helvetica, sans-serif;}
+        body{background: #0d0d0d; color: #f2f2f2;}
+        header {display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; position:sticky; top: 0; background:rgba(13,13,13,.92) ; border-bottom: 1px solid #222; z-index: 10;}
+        .logo {font-size: 24px; font-weight: 800;}
+        nav a {color: #ccc;text-decoration: none; margin-left:25px; font-weight: 600;}
+        nav a:hover {color:  #25d366;}
+        .hero {min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 40px 20px;
+        background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.86)), url('ng.jpg');
+        background-size: cover; background-position: center;} 
+        .hero h1 {font-size: 56px;}
+        .hero h1 span {color: #25d366;}
+        .hero p {color: #bbb; font-size: 19px; margin: 18px 0 30px; max-width: 600px; line-height: 1.7;}
+        .btn {background-color: #25d366; color: black; padding: 15px 30px;border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 17px;}
+        section {max-width: 1100px; margin: 0 auto; padding: 80px 20px;}
+        section h2 {font-size: 36px; text-align: center; margin-bottom: 40px;}
+        section h2 span {color: #25d366;}
+        section p {max-width: 600px; margin: auto; line-height: 1.7; color: #ddd; text-align: center;}
+        .skills, .links{display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;}
+        .skills div {border: 1px solid #25d366; color: #25d366; padding: 10px 18px; border-radius: 25px;}
+        .project {max-width: 500px; margin: auto; border: 1px solid #333; border-radius: 15px; padding: 25px; background: #111; text-align: center;}
+        .project a, .links a {display: inline-block; margin-top: 15px; background: #25d366; color: black; font-weight: bold; text-decoration: none;padding: 12px 25px; border-radius: 25px; box-shadow: 0 0 15px #25d366;}
+        @media (max-width: 600px;) {
+        header {padding: 16px 20px;}
+        nav a {margin-left: 14px; font-size: 14px;}
+        .hero h1{font-size: 38px;}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">NASSER<span>.</span></div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+            </nav>
+            </header>
+
+            <div class="hero">
+                <h1>Hi, i'm <span>NASSER</span></h1>
+                <p>Welcome to my site</p>
+                <a class="btn" href="#about">See More</a>
+                </div>
+
+                <section id="about">
+                    <h2>About <span>Me</span></h2>
+                    <p> I'm student and web devaloper from Egypt</p>
+                </section>
+
+                <section id="skills">
+                    <h2>My <span>Skills</span></h2>
+                    <div class="skills">
+                        <div>HTML</div>
+                        <div>CSS</div>
+                        <div>javaScript</div>
+                        <div>WhatAapp ordering</div>
+                    </div>
+                </section>
+
+<section id="Contact">
+    <h2>Contact <span>Me</span></h2>
+    <div class="links">
+        <a href="https://wa.me/201105574016" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/coldnasser" target="_blank">Instagram</a>
+    </div>
+</section>
+
+</body>
+</html>
